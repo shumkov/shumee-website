@@ -179,6 +179,9 @@ strong {
 .icon--social-youtube {
   background-image: url("../img/siteimage/icon-social-youtube.svg");
 }
+.icon--social-instagram {
+  background-image: url("../img/siteimage/icon-social-instagram.svg");
+}
 
 .svg-icon {
   display: inline-block;
